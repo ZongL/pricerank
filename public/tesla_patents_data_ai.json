@@ -1,7 +1,115 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1722,
+    "numFound": 1734,
     "docs": [
+        {
+            "documentId": "US-20260369193-A1",
+            "datePublished": "2026-11-19",
+            "title": "FAULT-TOLERANT OPERATION FOR DISPLAY SYSTEM",
+            "patentNumber": "20260369193",
+            "inventors": "Rundeddu; Edoardo et al.",
+            "pageCount": 16,
+            "AI_Opinion": "该专利涉及显示系统的容错运行技术，可能包括：冗余显示通道、故障检测与自动切换、像素/区域级失效补偿、降级显示模式、多控制器热备份、信号完整性监控及 graceful degradation（优雅降级）机制，确保单点故障时系统仍可安全运行。"
+        },
+        {
+            "documentId": "US-20260365002-A1",
+            "datePublished": "2026-11-19",
+            "title": "THIN SUN VISOR WITH ROTARY DETENT MECHANISM",
+            "patentNumber": "20260365002",
+            "inventors": "Boehm; Markus et al.",
+            "pageCount": 19,
+            "AI_Opinion": "该专利涉及超薄遮阳板技术，核心可能包括：旋转棘爪定位机构（实现多角度悬停）、紧凑折叠结构、轻量化材料应用，以及集成化设计减少厚度，同时保持遮阳功能与操作手感。"
+        },
+        {
+            "documentId": "US-20260367622-A1",
+            "datePublished": "2026-11-19",
+            "title": "ENHANCED USER INTERFACE GENERATION FOR PARKING BASED ON OCCUPANCY MACHINE LEARNING MODELS",
+            "patentNumber": "20260367622",
+            "inventors": "LEUNG; Brandon et al.",
+            "pageCount": 32,
+            "AI_Opinion": "该专利可能涉及：基于机器学习（如CNN/ occupancy network）的停车位占用检测；实时生成动态用户界面，显示可用车位、导航路径及置信度可视化；融合车载传感器（摄像头/超声波）数据；预测性停车推荐与自动化泊车引导系统。"
+        },
+        {
+            "documentId": "US-20260370101-A1",
+            "datePublished": "2026-11-19",
+            "title": "ELECTRIC MOTOR WITH MITIGATION OF ELECTRICALLY INDUCED BEARING DAMAGE (EIBD)",
+            "patentNumber": "20260370101",
+            "inventors": "Chaniotis; Antonios et al.",
+            "pageCount": 20,
+            "AI_Opinion": "该专利涉及缓解电感应轴承损坏(EIBD)的电机技术，可能包括：陶瓷/绝缘涂层轴承、导电环/电刷接地装置、共模滤波器、优化PWM控制策略、法拉第屏蔽层、绝缘端盖或轴电压监测系统等，旨在消散轴电流、降低轴承电位差。"
+        },
+        {
+            "documentId": "US-12799790-B2",
+            "datePublished": "2026-11-17",
+            "title": "Power tailgate mechanism",
+            "patentNumber": "12799790",
+            "inventors": "Rahman; Rafath et al.",
+            "pageCount": 14,
+            "AI_Opinion": "该专利可能涉及：电动驱动电机、铰链连杆机构、位置传感器、防夹检测算法、手动/自动模式切换、紧急释放装置、CAN总线通信及车身控制模块集成，实现尾门自动开合与智能安全保护。"
+        },
+        {
+            "documentId": "US-12805312-B2",
+            "datePublished": "2026-11-17",
+            "title": "Electronic assemblies and methods of manufacturing the same",
+            "patentNumber": "12805312",
+            "inventors": "Li; Yong guo et al.",
+            "pageCount": 23,
+            "AI_Opinion": "该专利涉及电子组件及其制造方法，可能涵盖：功率模块封装、碳化硅/氮化镓器件集成、高效散热结构、电磁屏蔽设计、自动化装配工艺、电池管理系统(BMS)组件、逆变器/转换器模块化设计，以及车载电子轻量化与可靠性提升技术。"
+        },
+        {
+            "documentId": "US-12805405-B2",
+            "datePublished": "2026-11-17",
+            "title": "Cooled system-on-wafer with means for reducing the effects of electrostatic discharge and/or electromagnetic interference",
+            "patentNumber": "12805405",
+            "inventors": "Pang; Mengzhi et al.",
+            "pageCount": 16,
+            "AI_Opinion": "该专利涉及晶圆级系统(SoW)散热与电磁防护技术。核心可能包括：液冷微流道散热结构、ESD保护电路/二极管阵列、EMI屏蔽层或接地设计、介电材料隔离、以及集成滤波电容。针对Tesla Dojo等AI训练芯片的晶圆级封装，解决高密度集成下的热管理与信号完整性问题。"
+        },
+        {
+            "documentId": "US-12804798-B2",
+            "datePublished": "2026-11-17",
+            "title": "Cold plate having opening and related systems",
+            "patentNumber": "12804798",
+            "inventors": "Nasr; Mohamed Haitham Helmy et al.",
+            "pageCount": 24,
+            "AI_Opinion": "该专利涉及带开口的冷板技术，可能包括：液冷板内部流道设计、局部开口结构优化冷却效率、电池包热管理、降低压降、均温性控制、集成电气连接通道、模块化组装，以及用于电动汽车电池或功率电子的散热系统。"
+        },
+        {
+            "documentId": "US-20260355907-A1",
+            "datePublished": "2026-11-12",
+            "title": "CUTTING ASSEMBLY FOR ROOFING TILE",
+            "patentNumber": "20260355907",
+            "inventors": "PASTERNAK; Jacob et al.",
+            "pageCount": 29,
+            "AI_Opinion": "该专利涉及太阳能屋顶瓦切割组件，可能技术包括：精密切割刀具、瓦片定位夹具、防尘收集系统、激光/水刀切割、自动化进料机构、尺寸调节装置、边缘打磨单元及与光伏电池集成的无损切割工艺。"
+        },
+        {
+            "documentId": "US-20260355913-A1",
+            "datePublished": "2026-11-12",
+            "title": "WRENCH FOR SOLAR MOUNTING SYSTEM",
+            "patentNumber": "20260355913",
+            "inventors": "PASTERNAK; Jacob et al.",
+            "pageCount": 26,
+            "AI_Opinion": "该专利涉及太阳能安装系统的扳手技术，可能包含：快速锁紧/释放机构、扭矩控制、兼容多种导轨规格、防滑设计、集成测量功能、轻量化结构、防腐蚀材料，以及适配Tesla太阳能屋顶特定安装接口的专用棘轮或套筒设计。"
+        },
+        {
+            "documentId": "US-20260360814-A1",
+            "datePublished": "2026-11-12",
+            "title": "CARBON DIOXIDE SATURATED ELECTROLYTES FOR ENERGY STORAGE DEVICE, AND METHODS THEREOF",
+            "patentNumber": "20260360814",
+            "inventors": "Evans; Tyler et al.",
+            "pageCount": 23,
+            "AI_Opinion": "该专利涉及将CO₂饱和电解液用于储能装置。核心技术可能包括：CO₂高压溶解改善电解液离子电导率、降低粘度、稳定SEI膜；抑制锂枝晶生长；提升电池低温性能与循环寿命；适用于锂离子电池或超级电容器。方法可能涵盖CO₂加压注入工艺及电解液配方优化。"
+        },
+        {
+            "documentId": "US-20260356153-A1",
+            "datePublished": "2026-11-12",
+            "title": "VARIABLE-FLOW AIR VALVES FOR VEHICLE AIR SUSPENSION LEVELING",
+            "patentNumber": "20260356153",
+            "inventors": "Pitt; Julian et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利涉及**可变流量空气阀技术**，用于车辆空气悬架自动调平。核心可能包括：电磁阀/比例阀调节气囊充放气速率、高度传感器闭环控制、多腔室独立调节、自适应阻尼匹配，以及基于载荷/路况的实时流量分配算法，实现精准车身高度控制与能耗优化。"
+        },
         {
             "documentId": "US-12789738-B2",
             "datePublished": "2026-11-10",
@@ -5691,5 +5799,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Wed, 11 Nov 2026 03:27:15 GMT"
+    "Date": "Sat, 21 Nov 2026 04:31:00 GMT"
 }
