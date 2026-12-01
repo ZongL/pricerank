@@ -1,7 +1,124 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1734,
+    "numFound": 1747,
     "docs": [
+        {
+            "documentId": "US-12815139-B1",
+            "datePublished": "2026-12-01",
+            "title": "Systems and methods for enhanced brake-by-wire with included diversity and redundancy electrical fail safes",
+            "patentNumber": "12815139",
+            "inventors": "Sharma; Oruganti Prashanth et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利涉及线控制动技术，核心可能包括：多冗余传感器架构、异构执行器设计、故障检测与隔离算法、备用电源系统、机械冗余备份及CAN/Ethernet多总线通信，确保单点故障时制动功能安全降级。"
+        },
+        {
+            "documentId": "US-12819395-B2",
+            "datePublished": "2026-12-01",
+            "title": "Connector system for connecting processor systems and related methods",
+            "patentNumber": "12819395",
+            "inventors": "Li; Yong guo et al.",
+            "pageCount": 28,
+            "AI_Opinion": "该专利涉及处理器互联技术，可能包含：高速差分信号连接器、多处理器板对板互联、电磁屏蔽设计、热管理接口、可扩展模块化架构及低延迟数据传输协议，用于自动驾驶或车载计算平台的分布式处理系统互联。"
+        },
+        {
+            "documentId": "US-12819377-B2",
+            "datePublished": "2026-12-01",
+            "title": "Array of compliant connectors for electronic assemblies",
+            "patentNumber": "12819377",
+            "inventors": "Bhandari; Rishabh et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利涉及电子组件的柔性连接器阵列技术。核心可能包括：弹性导电结构（如弹簧针、导电聚合物）、多触点并行连接、热膨胀补偿设计、自对准装配机制，以及应对振动/应力的柔性互连方案，适用于电池模组、PCB堆叠或大型集成电路的可靠电气连接。"
+        },
+        {
+            "documentId": "US-12815056-B2",
+            "datePublished": "2026-12-01",
+            "title": "Inertia latch for a vehicle armrest",
+            "patentNumber": "12815056",
+            "inventors": "Wu; Chao et al.",
+            "pageCount": 26,
+            "AI_Opinion": "该专利涉及汽车扶手惯性锁止机构，核心技术可能包括：碰撞时利用惯性质量块触发机械锁止、防止扶手意外展开；离心/惯性触发机构；双向锁止棘爪；与安全带预紧或气囊联动的被动安全设计；轻量化复合材料惯性块。"
+        },
+        {
+            "documentId": "US-12815251-B2",
+            "datePublished": "2026-12-01",
+            "title": "Integrated components for vehicles",
+            "patentNumber": "12815251",
+            "inventors": "Stack; Marcus et al.",
+            "pageCount": 15,
+            "AI_Opinion": "该专利可能涉及：1）多合一电驱系统（电机+逆变器+减速器集成）；2）CTC/CTB电池底盘一体化；3）热管理集成模块；4）域控制器集中式电子架构；5）压铸一体式车身结构。核心方向为模块化、轻量化与制造降本。"
+        },
+        {
+            "documentId": "US-12815161-B2",
+            "datePublished": "2026-12-01",
+            "title": "Adjustable suspension for a vehicle",
+            "patentNumber": "12815161",
+            "inventors": "Van Rooyen; Joel et al.",
+            "pageCount": 17,
+            "AI_Opinion": "该专利可能涉及：空气弹簧/电磁悬挂高度调节、主动阻尼控制、多连杆几何可调结构、路面预瞄传感器融合、CDC连续阻尼阀、车身姿态实时补偿算法，以及基于载荷/驾驶模式的自适应标定策略。"
+        },
+        {
+            "documentId": "US-20260379386-A1",
+            "datePublished": "2026-11-26",
+            "title": "INTERLOCK FOR ROOFING PANEL ASSEMBLY",
+            "patentNumber": "20260379386",
+            "inventors": "RASMUSSEN; Bryce",
+            "pageCount": 31,
+            "AI_Opinion": "该专利涉及太阳能屋顶瓦片互锁结构，可能包含：瓦片边缘卡扣/滑槽机械互锁、防水密封垫圈、隐藏式紧固件、导电通路集成、抗风揭锁定机构及模块化快装设计，确保电气连接与结构固定一体化。"
+        },
+        {
+            "documentId": "US-20260379068-A1",
+            "datePublished": "2026-11-26",
+            "title": "ELECTROLYTE FILLING SYSTEMS FOR ENERGY STORAGE DEVICES",
+            "patentNumber": "20260379068",
+            "inventors": "Vong; Kin Nam et al.",
+            "pageCount": 19,
+            "AI_Opinion": "该专利涉及储能器件电解液注入系统，可能技术包括：真空注液、定量计量、防滴漏密封、惰性气体保护、多工位自动化、电解液回收循环、注液嘴快换结构、在线检测及压力控制等，旨在提升注液效率、一致性和安全性。"
+        },
+        {
+            "documentId": "US-20260373771-A1",
+            "datePublished": "2026-11-26",
+            "title": "LENS CLEANING SYSTEM",
+            "patentNumber": "20260373771",
+            "inventors": "Rocha; Joao Nuno et al.",
+            "pageCount": 17,
+            "AI_Opinion": "该专利可能涉及：高压流体喷嘴清洗、超声波振动除污、加热元件融冰、气动刮片、传感器检测污染度自动触发、回收过滤循环液、多喷头覆盖不同曲率镜面、电致变色镜集成加热、疏水涂层减少附着、激光或等离子干洗等组合技术。"
+        },
+        {
+            "documentId": "US-20260379188-A1",
+            "datePublished": "2026-11-26",
+            "title": "CONDUIT SUPPORT FOR SOLAR MOUNTING SYSTEM",
+            "patentNumber": "20260379188",
+            "inventors": "RASMUSSEN; Bryce",
+            "pageCount": 24,
+            "AI_Opinion": "该专利涉及太阳能安装系统的导管支撑技术，可能包括：电缆管理结构、防水密封设计、模块化快速连接、热膨胀补偿、接地保护集成，以及适应Tesla Solar Roof瓦片的隐蔽式布线方案，兼顾美观与电气安全。"
+        },
+        {
+            "documentId": "US-12807177-B2",
+            "datePublished": "2026-11-24",
+            "title": "Vision-based system training with simulated content",
+            "patentNumber": "12807177",
+            "inventors": "Duan; Pengfei Phil et al.",
+            "pageCount": 22,
+            "AI_Opinion": "该专利涉及基于视觉的模拟内容训练系统，核心技术可能包括：合成数据生成、神经网络仿真训练、传感器数据模拟（摄像头/雷达）、域随机化、场景重建及迁移学习，用于降低实车数据采集成本，提升自动驾驶感知模型泛化能力。"
+        },
+        {
+            "documentId": "US-12812737-B2",
+            "datePublished": "2026-11-24",
+            "title": "Induction heater for calender roller",
+            "patentNumber": "12812737",
+            "inventors": "Hilgers; Andy et al.",
+            "pageCount": 37,
+            "AI_Opinion": "该专利涉及感应加热技术用于压延辊，可能包括：电磁感应线圈设计、辊体材料选择（如导磁合金）、温度均匀性控制、分区加热方案、热效率优化、非接触式加热结构、冷却系统集成，以及针对电池极片等薄膜材料压延工艺的温度闭环控制。"
+        },
+        {
+            "documentId": "US-12808239-B2",
+            "datePublished": "2026-11-24",
+            "title": "Door assembly",
+            "patentNumber": "12808239",
+            "inventors": "Pancholi; Rajeevkumar P. et al.",
+            "pageCount": 14,
+            "AI_Opinion": "该专利可能涉及：电动隐藏式门把手、无框车门结构、电吸门/自动开合机构、传感器防夹系统、与车身一体化的密封设计，以及基于B柱或车顶铰链的鸥翼门/鹰翼门特殊开启方式。核心围绕自动化、空气动力学优化及智能感应交互。"
+        },
         {
             "documentId": "US-20260369193-A1",
             "datePublished": "2026-11-19",
@@ -5799,5 +5916,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Sat, 21 Nov 2026 04:31:00 GMT"
+    "Date": "Tue, 01 Dec 2026 12:37:41 GMT"
 }
