@@ -1,7 +1,115 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1747,
+    "numFound": 1759,
     "docs": [
+        {
+            "documentId": "US-20260400880-A1",
+            "datePublished": "2026-12-10",
+            "title": "BRAZED DIE CAST COLD PLATE",
+            "patentNumber": "20260400880",
+            "inventors": "Au; Cindy et al.",
+            "pageCount": 12,
+            "AI_Opinion": "该专利涉及钎焊（Brazed）连接的压铸（Die Cast）冷板技术，可能用于电池热管理。核心创新或在于：压铸铝/镁合金基体与钎焊复合流道结构，兼顾结构强度、轻量化与散热效率，优化液冷板成本与可靠性。"
+        },
+        {
+            "documentId": "US-20260394531-A1",
+            "datePublished": "2026-12-10",
+            "title": "ELECTRIC FAN CAR",
+            "patentNumber": "20260394531",
+            "inventors": "Cymbalist; Niccolo et al.",
+            "pageCount": 10,
+            "AI_Opinion": "该专利可能涉及：1）轮毂电机直驱风扇推进系统；2）垂直起降（VTOL）矢量推力布局；3）高功率密度电池热管理；4）分布式电推进（DEP）飞控算法；5）低噪音大推力涵道风扇设计。核心是将电动汽车三电技术迁移至eVTOL航空器。"
+        },
+        {
+            "documentId": "US-20260394530-A1",
+            "datePublished": "2026-12-10",
+            "title": "DEPLOYABLE AND ACTIVE REAR WING ASSEMBLY WITH SAFETY FEATURES",
+            "patentNumber": "20260394530",
+            "inventors": "Lemire; David et al.",
+            "pageCount": 34,
+            "AI_Opinion": "该专利涉及可展开主动式后翼组件，核心技术可能包括：电动/液压展开机构、自适应空气动力学调节、碰撞时主动溃缩或自动收折的安全机制、传感器联动控制系统，以及故障保护冗余设计，兼顾性能提升与行人/乘员安全。"
+        },
+        {
+            "documentId": "US-20260396770-A1",
+            "datePublished": "2026-12-10",
+            "title": "CONE-TEXTURED GLARE SHIELD FOR ENHANCED CAMERA VISION",
+            "patentNumber": "20260396770",
+            "inventors": "Boehm; Markus et al.",
+            "pageCount": 23,
+            "AI_Opinion": "该专利涉及锥形纹理防眩罩技术，可能包括：微锥阵列表面结构散射强光、特定角度纹理优化入射光、多层级光学滤波、与摄像头模组的集成设计，以及AI算法配合的实时眩光抑制，解决夜间车灯/逆光导致的成像过曝问题。"
+        },
+        {
+            "documentId": "US-20260395693-A1",
+            "datePublished": "2026-12-10",
+            "title": "DOOR ASSEMBLY",
+            "patentNumber": "20260395693",
+            "inventors": "Pancholi; Rajeevkumar P. et al.",
+            "pageCount": 13,
+            "AI_Opinion": "该专利可能涉及：1）隐藏式门把手电动弹出机构；2）无框车门与车身密封技术；3）触控/感应式开启系统；4）轻量化复合材料门板结构；5）集成传感器与线束的模块化设计；6）碰撞安全吸能结构。核心指向电动车门的智能化与空气动力学优化。"
+        },
+        {
+            "documentId": "US-20260396062-A1",
+            "datePublished": "2026-12-10",
+            "title": "AIR STEERING ASSEMBLY COMPRISING ELASTOMERIC STEERING VANES",
+            "patentNumber": "20260396062",
+            "inventors": "Bergin; Connor et al.",
+            "pageCount": 15,
+            "AI_Opinion": "该专利可能涉及：1）弹性体材料制成的可变形转向叶片，替代传统刚性襟翼；2）气动转向机构，通过气流驱动弹性叶片偏转实现矢量控制；3）无机械连杆的轻量化设计，减少活动部件；4）可能应用于Tesla车辆或SpaceX火箭的矢量推进系统。"
+        },
+        {
+            "documentId": "US-12823441-B2",
+            "datePublished": "2026-12-08",
+            "title": "Fast fill valve for closed loop fluid system",
+            "patentNumber": "12823441",
+            "inventors": "Kopitz; Jan et al.",
+            "pageCount": 15,
+            "AI_Opinion": "该专利涉及闭式流体系统快速加注阀技术，可能包含：自密封快接结构、单向止回阀防止泄漏、压力平衡设计、集成过滤/排气功能，以及适配高压冷却液或电池热管理系统的无泄漏连接方案，实现维护时快速安全换液。"
+        },
+        {
+            "documentId": "US-12822595-B2",
+            "datePublished": "2026-12-08",
+            "title": "Hydraulic overlay system for reducing brake drag",
+            "patentNumber": "12822595",
+            "inventors": "Shiff; Benjamin Marc Russell et al.",
+            "pageCount": 8,
+            "AI_Opinion": "该专利涉及液压叠加系统减少制动拖滞。关键技术可能包括：液压活塞回位机构、低残余力密封设计、主动间隙调节、制动钳滑移优化，以及通过液压控制实现制动片与盘分离，降低摩擦损耗，提升电动车续航里程。"
+        },
+        {
+            "documentId": "US-12822618-B2",
+            "datePublished": "2026-12-08",
+            "title": "Dynamically determining vehicle pitch",
+            "patentNumber": "12822618",
+            "inventors": "Yong; Harris et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利涉及动态测量车辆俯仰角的技术，可能包括：加速度计/陀螺仪传感器融合、空气悬架高度调节、载荷补偿算法、驾驶模式自适应、路面坡度实时估算，以及基于俯仰角的灯光自动调节、能量回收优化和自动驾驶控制增强。"
+        },
+        {
+            "documentId": "US-20260383827-A1",
+            "datePublished": "2026-12-03",
+            "title": "VEHICLE HOOD HINGE ASSEMBLY",
+            "patentNumber": "20260383827",
+            "inventors": "Rahman; Rafath et al.",
+            "pageCount": 26,
+            "AI_Opinion": "该专利可能涉及：1) 行人保护铰链，碰撞时引擎盖弹起缓冲；2) 主动式铰链执行器；3) 轻量化铝合金/复合材料结构；4) 模块化快拆设计；5) 集成传感器触发机构。核心应为提升行人安全性的主动弹起铰链系统。"
+        },
+        {
+            "documentId": "US-20260387081-A1",
+            "datePublished": "2026-12-03",
+            "title": "EFFICIENT SELECTION OF SINGLE INSTRUCTION MULTIPLE DATA OPERATIONS FOR NEURAL PROCESSING UNITS",
+            "patentNumber": "20260387081",
+            "inventors": "Hopper; Daniel et al.",
+            "pageCount": 12,
+            "AI_Opinion": "该专利涉及神经网络处理单元(NPU)的SIMD指令优化选择技术，可能包括：基于张量形状动态匹配最优SIMD指令宽度、运算融合策略、数据布局感知调度、功耗-性能权衡的指令选择算法，以及针对矩阵/卷积运算的向量化优化。核心是通过智能指令选择提升NPU计算效率。"
+        },
+        {
+            "documentId": "US-20260392086-A1",
+            "datePublished": "2026-12-03",
+            "title": "SEMICONDUCTOR DEVICE PACKAGE WITH IMPROVED COOLING",
+            "patentNumber": "20260392086",
+            "inventors": "Chi; William Thomas et al.",
+            "pageCount": 32,
+            "AI_Opinion": "该专利可能涉及：1) 嵌入式散热片或热界面材料；2) 双面/立体冷却结构；3) 微流道液冷集成；4) 高导热基板（如SiC/金属基复合材料）；5) 芯片级热管理优化，针对功率半导体（如Tesla自研SiC器件）提升散热效率与功率密度。"
+        },
         {
             "documentId": "US-12815139-B1",
             "datePublished": "2026-12-01",
@@ -5916,5 +6024,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Tue, 01 Dec 2026 12:37:41 GMT"
+    "Date": "Fri, 11 Dec 2026 12:31:51 GMT"
 }
