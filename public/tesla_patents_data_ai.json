@@ -1,7 +1,34 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1759,
+    "numFound": 1762,
     "docs": [
+        {
+            "documentId": "US-20260407555-A1",
+            "datePublished": "2026-12-17",
+            "title": "BUILDING-INTEGRATED PHOTOVOLTAIC ROOFING SYSTEM FOR STANDING SEAM ROOFS",
+            "patentNumber": "20260407555",
+            "inventors": "RASMUSSEN; Bryce et al.",
+            "pageCount": 41,
+            "AI_Opinion": "该专利涉及**立缝屋顶建筑光伏一体化(BIPV)**技术，核心可能包括：光伏瓦片与立缝金属屋顶的机械集成结构、防水密封系统、隐藏式电缆走线、模块化快装设计，以及兼顾发电与建筑美学的外观融合方案。"
+        },
+        {
+            "documentId": "US-20260407554-A1",
+            "datePublished": "2026-12-17",
+            "title": "SOLAR PANEL MOUNTING SYSTEM",
+            "patentNumber": "20260407554",
+            "inventors": "RASMUSSEN; Bryce",
+            "pageCount": 37,
+            "AI_Opinion": "该专利可能涉及：1）屋顶集成式安装支架结构；2）免打孔快拆连接件；3）角度可调追踪机构；4）线缆隐藏走线设计；5）防水密封接口；6）模块化拼接系统。核心解决传统太阳能板安装复杂、渗漏风险及美观性问题。"
+        },
+        {
+            "documentId": "US-20260402895-A1",
+            "datePublished": "2026-12-17",
+            "title": "VERTICAL ENERGY STORAGE DEVICE ENCLOSURE AND SYSTEMS THEREOF FOR A ROBOT",
+            "patentNumber": "20260402895",
+            "inventors": "Silberman; Rebecca Faith et al.",
+            "pageCount": 24,
+            "AI_Opinion": "该专利涉及机器人垂直储能装置外壳技术，可能包含：模块化电池垂直堆叠结构、热管理系统、抗震/防护外壳设计、快速换电接口、空间优化布局及与机器人本体的集成方案，旨在提升能量密度与维护便利性。"
+        },
         {
             "documentId": "US-20260400880-A1",
             "datePublished": "2026-12-10",
@@ -6024,5 +6051,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Fri, 11 Dec 2026 12:31:51 GMT"
+    "Date": "Mon, 21 Dec 2026 02:53:31 GMT"
 }
