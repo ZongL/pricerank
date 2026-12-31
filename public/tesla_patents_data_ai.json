@@ -1,7 +1,106 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1762,
+    "numFound": 1773,
     "docs": [
+        {
+            "documentId": "US-12848076-B2",
+            "datePublished": "2026-12-29",
+            "title": "Energy storage cell",
+            "patentNumber": "12848076",
+            "inventors": "Pires; Andrew et al.",
+            "pageCount": 14,
+            "AI_Opinion": "该专利可能涉及：1）新型电池化学体系（如高镍/无钴正极、硅碳负极）；2）电芯结构设计（无极耳、4680大圆柱、叠片工艺）；3）热管理集成；4）制造工艺创新（干电极、预锂化）；5）BMS算法优化。核心指向降本增效与能量密度提升。"
+        },
+        {
+            "documentId": "US-12844064-B2",
+            "datePublished": "2026-12-29",
+            "title": "Floatable clip retainer",
+            "patentNumber": "12844064",
+            "inventors": "Yu; Yongquan et al.",
+            "pageCount": 23,
+            "AI_Opinion": "该专利涉及一种**浮动式卡扣保持器**，可能技术包括：弹性浮动结构补偿公差、卡扣自锁/快拆设计、防异响缓冲垫、多向调节安装座，以及用于内饰板/线束的模块化固定方案，兼顾装配效率与NVH性能。"
+        },
+        {
+            "documentId": "US-12844824-B2",
+            "datePublished": "2026-12-29",
+            "title": "Curable electrical joint composition",
+            "patentNumber": "12844824",
+            "inventors": "Hall-Snyder; Nathaniel et al.",
+            "pageCount": 12,
+            "AI_Opinion": "该专利涉及可固化导电胶/焊膏技术，用于电气连接。核心可能包括：导电填料（银/铜/碳纳米管）、树脂基体（环氧/硅酮）、低温固化工艺、高导电/导热性、机械柔韧性，以及电池组或功率模块中的电芯互连、热管理应用。"
+        },
+        {
+            "documentId": "US-20260413758-A1",
+            "datePublished": "2026-12-24",
+            "title": "MULTIPLE AUTONOMOUS COMPUTE SYSTEMS WITH HARDWARE ARBITRATION",
+            "patentNumber": "20260413758",
+            "inventors": "Wu; Tsang-Yung et al.",
+            "pageCount": 24,
+            "AI_Opinion": "该专利涉及特斯拉自动驾驶冗余架构：多独立计算系统通过硬件仲裁器实现故障切换，确保关键决策可靠性。核心技术包括异构芯片冗余、硬件级实时仲裁、确定性时序同步及安全监控机制，避免单点失效。"
+        },
+        {
+            "documentId": "US-20260413743-A1",
+            "datePublished": "2026-12-24",
+            "title": "MULTIPLE AUTONOMOUS COMPUTE SYSTEMS WITH FAILOVER MANEUVER",
+            "patentNumber": "20260413743",
+            "inventors": "Chokshi; Kunvar et al.",
+            "pageCount": 25,
+            "AI_Opinion": "该专利涉及多自主计算系统冗余架构，主系统故障时备用系统接管，执行故障转移机动（Failover Maneuver）。关键技术包括：异构冗余计算、实时状态监控、无缝切换机制、安全状态决策及车辆控制权限迁移。"
+        },
+        {
+            "documentId": "US-20260413768-A1",
+            "datePublished": "2026-12-24",
+            "title": "MANAGEMENT OF AI-ENABLED EGOS",
+            "patentNumber": "20260413768",
+            "inventors": "JOSYULA; Rajasekhar et al.",
+            "pageCount": 23,
+            "AI_Opinion": "该专利可能涉及：1)驾驶员/用户个性化AI画像（Ego）管理；2)多用户驾驶偏好学习与切换；3)AI驾驶风格自适应调整；4)隐私与数据隔离机制；5)车队级Ego模型协同优化。核心是通过AI实现人车交互的个性化与情境感知。"
+        },
+        {
+            "documentId": "US-20260411168-A1",
+            "datePublished": "2026-12-24",
+            "title": "ENHANCED VEHICLE SEAT VENTILATION AND CONSTRUCTION TECHNIQUES",
+            "patentNumber": "20260411168",
+            "inventors": "Sadoo; Olav et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利可能涉及：座椅通风结构优化、气流通道设计、轻量化材料应用、模块化组装工艺、主动冷却/加热系统集成、低噪音风机布置、人体工学支撑与通风结合、以及降低制造成本的创新连接技术。"
+        },
+        {
+            "documentId": "US-20260411590-A1",
+            "datePublished": "2026-12-24",
+            "title": "ACTIVE MATERIAL PARTICLES, PROCESSES THEREOF, AND APPARATUSES USEFUL IN THE MANUFACTURE THEREOF",
+            "patentNumber": "20260411590",
+            "inventors": "Ewald; Bastian et al.",
+            "pageCount": 64,
+            "AI_Opinion": "该专利涉及**活性材料颗粒**及其制备工艺与制造设备。可能技术包括：硅基/碳基负极材料、纳米结构颗粒设计、化学气相沉积（CVD）或机械合金化合成、表面包覆改性、连续式反应器设备，以及提升电池能量密度与循环寿命的规模化制造工艺。"
+        },
+        {
+            "documentId": "US-20260418210-A1",
+            "datePublished": "2026-12-24",
+            "title": "SEMICONDUCTOR DEVICE PACKAGE ASSEMBLY METHODS AND APPARATUSES",
+            "patentNumber": "20260418210",
+            "inventors": "Chi; William Thomas",
+            "pageCount": 27,
+            "AI_Opinion": "该专利涉及半导体器件封装技术，可能包括：功率模块（如SiC/GaN）的封装工艺、散热结构设计、多芯片集成、引线键合或铜Clip互连、DBC/AMB基板应用、以及针对电动车逆变器/充电器的高可靠性封装方法。"
+        },
+        {
+            "documentId": "US-20260411227-A1",
+            "datePublished": "2026-12-24",
+            "title": "SYSTEMS AND METHODS FOR ENHANCED BRAKE-BY-WIRE WITH INCLUDED DIVERSITY AND REDUNDANCY ELECTRICAL FAIL SAFES",
+            "patentNumber": "20260411227",
+            "inventors": "Sharma; Oruganti Prashanth et al.",
+            "pageCount": 18,
+            "AI_Opinion": "该专利涉及线控制动系统，核心技术可能包括：双冗余电子架构、多通道传感器融合、异构执行器设计、故障自诊断与隔离、降级运行模式、独立电源备份，以及符合功能安全（ISO 26262）的失效可运行（fail-operational）机制。"
+        },
+        {
+            "documentId": "US-12839431-B2",
+            "datePublished": "2026-12-22",
+            "title": "Generating training data for vision systems detecting moving objects",
+            "patentNumber": "12839431",
+            "inventors": "Musk; James Anthony et al.",
+            "pageCount": 25,
+            "AI_Opinion": "该专利可能涉及：1)合成数据生成，用仿真引擎创建动态场景；2)数据增强技术，对真实图像添加运动模糊、轨迹变化；3)自动标注方法，生成边界框/光流标签；4)域随机化，提升模型泛化性；5)时序一致性处理，确保视频帧连贯。核心解决移动目标检测的数据稀缺与标注成本高问题。"
+        },
         {
             "documentId": "US-20260407555-A1",
             "datePublished": "2026-12-17",
@@ -6051,5 +6150,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Mon, 21 Dec 2026 02:53:31 GMT"
+    "Date": "Thu, 31 Dec 2026 04:02:44 GMT"
 }
