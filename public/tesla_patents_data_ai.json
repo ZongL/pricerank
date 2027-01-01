@@ -1,7 +1,79 @@
 {
     "cursorMarker": "AoJwgMjRm4wDNzYwMjAxNjY3IVVTLVVTLTExODM3NTIz",
-    "numFound": 1773,
+    "numFound": 1781,
     "docs": [
+        {
+            "documentId": "US-20260420073-A1",
+            "datePublished": "2026-12-31",
+            "title": "VEHICLE SEAT WITH INTEGRATED ELECTRICAL DISTRIBUTION",
+            "patentNumber": "20260420073",
+            "inventors": "Yuan; Cheng Hao et al.",
+            "pageCount": 29,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260420029-A1",
+            "datePublished": "2026-12-31",
+            "title": "CAPACITIVE-INDUCTIVE HYBRID MODE SWITCHING FOR WIRELESS CHARGING",
+            "patentNumber": "20260420029",
+            "inventors": "Zheng; Liran et al.",
+            "pageCount": 29,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260422033-A1",
+            "datePublished": "2026-12-31",
+            "title": "SYSTEMS AND METHODS FOR TESTING ACTIVE DEVICES UNDER NON-STATIC OPERATING CONDITIONS",
+            "patentNumber": "20260422033",
+            "inventors": "Parkhideh; Babak et al.",
+            "pageCount": 18,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260423971-A1",
+            "datePublished": "2026-12-31",
+            "title": "SUPPLEMENTING VISION-BASED SYSTEM TRAINING WITH SIMULATED CONTENT",
+            "patentNumber": "20260423971",
+            "inventors": "WILSON; Matthew et al.",
+            "pageCount": 22,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260426574-A1",
+            "datePublished": "2026-12-31",
+            "title": "INDUCTION HEATER FOR CALENDAR ROLLER",
+            "patentNumber": "20260426574",
+            "inventors": "Hilgers; Andy et al.",
+            "pageCount": 39,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260424556-A1",
+            "datePublished": "2026-12-31",
+            "title": "SINTERED CATHODE ACTIVE MATERIAL BRICKS AND METHODS THEREOF",
+            "patentNumber": "20260424556",
+            "inventors": "Caldwell; Turner Boris et al.",
+            "pageCount": 18,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260424466-A1",
+            "datePublished": "2026-12-31",
+            "title": "FLUX SHAPING INDUCTOR STRUCTURES FOR REDUCED HIGH-FREQUENCY LOSSES",
+            "patentNumber": "20260424466",
+            "inventors": "Qiu; Jizheng et al.",
+            "pageCount": 34,
+            "AI_Opinion": 404
+        },
+        {
+            "documentId": "US-20260426628-A1",
+            "datePublished": "2026-12-31",
+            "title": "INDUCTION REFLOW OF PRINTED CIRCUIT BOARD ASSEMBLY",
+            "patentNumber": "20260426628",
+            "inventors": "Zhang; Xuan et al.",
+            "pageCount": 23,
+            "AI_Opinion": 404
+        },
         {
             "documentId": "US-12848076-B2",
             "datePublished": "2026-12-29",
@@ -6150,5 +6222,5 @@
             "AI_Opinion": "该专利可能涉及一种逆变器技术，用于电动汽车或储能系统中将直流电(DC)转换为交流电(AC)。技术可能包括高效率的电力转换、先进的冷却解决方案、以及与电池管理系统的集成，旨在优化能量流动、提升车辆性能和延长电池寿命。"
         }
     ],
-    "Date": "Thu, 31 Dec 2026 04:02:44 GMT"
+    "Date": "Fri, 01 Jan 2027 04:20:09 GMT"
 }
